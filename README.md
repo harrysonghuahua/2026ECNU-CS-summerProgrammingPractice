@@ -13,13 +13,23 @@
 | [1001exchange.cpp](1001exchange.cpp) | 进制转换 | 将A进制数转换为B进制数 |
 | [1002Rtodec.cpp](1002Rtodec.cpp) | R进制转十进制 | 将R进制数转换为最简带分数形式 |
 | [1003minnum.cpp](1003minnum.cpp) | 最小数值 | 分配数码使字符串表示的数值最小 |
+| [1003jichu.cpp](1003jichu.cpp) | 最小数值(基础版) | 使用冒泡排序实现的基础版本 |
 | [1004.cpp](1004.cpp) | 十六进制输出 | 输出整数/浮点数的十六进制字节表示 |
 | [1005packingdensity.cpp](1005packingdensity.cpp) | 字符密度 | 统计字符串的二进制1的个数占比 |
 | [1006primenum.cpp](1006primenum.cpp) | 素数进制加法 | 使用素数作为基底实现混合进制加法 |
 | [1007balencetenary.cpp](1007balencetenary.cpp) | 平衡三进制 | 将平衡三进制转换为十进制带分数 |
-| [1008biginteger.cpp](1008biginteger.cpp) | 大整数加法 | 使用字符串实现任意精度大整数加法 |
-| [1009binaryreverse.cpp](1009binaryreverse.cpp) | 二进制反转 | 十进制转二进制反转后转回十进制 |
-| [1010highprecisiondecimal.cpp](1010highprecisiondecimal.cpp) | 高精度小数加法 | 支持任意精度的十进制小数加法 |
+| [1008pointpair.cpp](1008pointpair.cpp) | 点对最小距离和 | 排序后相邻点配对，求和最小距离 |
+| [1009strcmppro.cpp](1009strcmppro.cpp) | 字符串比较排序 | 按数字大小优先排序，数字相同按字典序 |
+| [1010emailsort.cpp](1010emailsort.cpp) | 邮箱排序 | 按域名升序，域名相同按用户名降序 |
+| [1011mayasort.cpp](1011mayasort.cpp) | 玛雅日历排序 | 将玛雅日期转换为总天数进行排序 |
+| [1012biginteger.cpp](1012biginteger.cpp) | 大整数加法 | 使用字符串实现任意精度大整数加法 |
+| [1013binaryreverse.cpp](1013binaryreverse.cpp) | 二进制反转 | 十进制转二进制反转后转回十进制 |
+| [1014highprecisiondecimal.cpp](1014highprecisiondecimal.cpp) | 高精度小数加法 | 支持任意精度的十进制小数加法 |
+| [1015highprefloatjianfa.cpp](1015highprefloatjianfa.cpp) | 高精度小数减法 | 支持任意精度的十进制小数减法 |
+| [1016取模.cpp](1016取模.cpp) | 快速幂取模 | 使用快速幂算法计算 (A^B) % C |
+| [1017negabinary.cpp](1017negabinary.cpp) | 负二进制转换 | 将十进制数转换为负二进制表示 |
+| [1018fraction.cpp](1018fraction.cpp) | 分数求和 | 多个分数相加并化简为最简形式 |
+| [1019counttokens.cpp](1019counttokens.cpp) | 字符统计 | 统计大写、小写、空格、数字和其他字符数量 |
 
 ---
 
@@ -44,14 +54,6 @@
 
 4. **双步转换策略**：A进制 → 十进制 → B进制
 
-### 算法流程
-
-```
-A进制字符串 → 十进制数值 → B进制字符串
-    ↓              ↓              ↓
- 霍纳法则     中间过渡       除基取余+乘基取整
-```
-
 ---
 
 ## 1002Rtodec.cpp - R进制转十进制
@@ -75,13 +77,6 @@ A进制字符串 → 十进制数值 → B进制字符串
 
 4. **负数处理**：先处理绝对值，最后添加负号
 
-### 关键公式
-
-```
-总分数 = (整数部分 × R^k + 小数部分) / R^k
-化简后分数 = 总分数 / GCD(分子, 分母)
-```
-
 ---
 
 ## 1003minnum.cpp - 最小数值
@@ -103,13 +98,26 @@ A进制字符串 → 十进制数值 → B进制字符串
    - 首位字符必须分配最小非零数码（1）
    - 其余字符按权重降序排列，依次分配剩余数码
 
-### 算法流程
+---
 
-```
-统计字符 → 计算权重 → 排序分配数码 → 计算结果
-   ↓           ↓            ↓            ↓
-set去重    powB预计算    贪心分配     __int128累加
-```
+## 1003jichu.cpp - 最小数值(基础版)
+
+### 题目描述
+
+与1003minnum.cpp相同，但使用基础的冒泡排序实现。
+
+### 核心知识点
+
+1. **冒泡排序**：基础的比较交换排序算法
+   - 时间复杂度：O(n²)
+   - 适合小规模数据排序
+
+2. **数组去重**：手动遍历实现字符去重
+   - 双重循环检查已存在元素
+
+3. **权重计算**：与进阶版相同的权重计算逻辑
+
+4. **字符数组下标**：使用 `unsigned char` 作为数组下标直接映射字符到数码
 
 ---
 
@@ -133,11 +141,6 @@ set去重    powB预计算    贪心分配     __int128累加
    - 整数：4字节（`int`）
    - 浮点数：8字节（`double`）
 
-### 输出格式
-
-- 整数：输出4个字节的十六进制值
-- 浮点数：输出8个字节的十六进制值
-
 ---
 
 ## 1005packingdensity.cpp - 字符密度
@@ -157,19 +160,6 @@ set去重    powB预计算    贪心分配     __int128累加
 3. **字符编码**：每个字符占8位（1字节），统计所有字符的二进制1个数
 
 4. **字符串读取**：使用 `getline()` 读取整行，保留空格等特殊字符
-
-### 算法流程
-
-```
-输入字符串 → 遍历每个字符 → 统计每个字节中1的个数 → 计算比例并化简
-```
-
-### 关键公式
-
-```
-密度 = 1的个数 / (字符数 × 8)
-化简后分数 = 密度 / GCD(1的个数, 总位数)
-```
 
 ---
 
@@ -191,24 +181,6 @@ set去重    powB预计算    贪心分配     __int128累加
 3. **字符串解析**：使用 `stringstream` 分割逗号分隔的数字
 
 4. **数组反转**：方便从低位到高位进行加法运算
-
-### 算法流程
-
-```
-输入字符串 → 分割数组 → 反转（低位在前）→ 逐位相加 → 反转输出
-```
-
-### 关键代码
-
-```cpp
-for (int i = 0; i < max_len || carry > 0; i++) {
-    int base = prime[i];           // 当前位的基底是第i个素数
-    int total = a + b + carry;
-    int cur = total % base;        // 当前位的值
-    carry = total / base;          // 进位到下一位
-    sum.push_back(cur);
-}
-```
 
 ---
 
@@ -233,22 +205,150 @@ for (int i = 0; i < max_len || carry > 0; i++) {
 
 4. **符号处理**：结果为负时单独处理
 
-### 算法流程
+---
 
-```
-平衡三进制 → 整数部分 + 小数部分 → 合并为分数 → 化简为带分数
-```
+## 1008pointpair.cpp - 点对最小距离和
 
-### 关键公式
+### 题目描述
 
-平衡三进制 `d_n d_{n-1} ... d_1 d_0 . d_{-1} d_{-2} ... d_{-k}` 的值：
-```
-value = Σ(d_i × 3^i)  其中 d_i ∈ {-1, 0, 1}
+给定n个点的坐标，将它们两两配对，使得所有配对点之间的距离之和最小。
+
+### 核心知识点
+
+1. **排序策略**：排序后相邻点配对是最优策略
+   - 贪心选择性质：最小化总距离的最优配对一定是相邻的
+
+2. **排序算法**：使用 `sort()` 进行快速排序
+
+3. **数学证明**：
+   - 交换不等式：对于已排序的点 a ≤ b ≤ c ≤ d，(b-a)+(d-c) ≤ (c-a)+(d-b)
+
+4. **复杂度分析**：
+   - 时间复杂度：O(n log n)，主要由排序决定
+   - 空间复杂度：O(n)
+
+### 关键代码
+
+```cpp
+sort(x.begin(), x.end());
+long long res = 0;
+for (long long i = 0; i < n-1; i += 2) {
+    res += x[i + 1] - x[i];
+}
 ```
 
 ---
 
-## 1008biginteger.cpp - 大整数加法
+## 1009strcmppro.cpp - 字符串比较排序
+
+### 题目描述
+
+输入若干字符串，按以下规则排序：
+1. 如果包含数字，按数字大小升序排列
+2. 如果都不含数字，按字典序升序排列
+3. 一个含数字一个不含，不含数字的排在前面
+
+### 核心知识点
+
+1. **自定义比较函数**：实现 `bool cmp(const string &a, const string &b)`
+   - 作为 `sort()` 的第三个参数
+
+2. **数字提取**：遍历字符串提取所有数字字符
+   - `isdigit(c)` 判断是否为数字
+
+3. **优先级排序**：
+   - 无数字 < 有数字
+   - 数字小 < 数字大
+   - 数字相同按字典序
+
+### 关键代码
+
+```cpp
+bool cmp(const string &a, const string &b){
+    long long na, nb;
+    bool ha = getnumber(a, na);  // 提取数字
+    bool hb = getnumber(b, nb);
+    if(!ha && !hb) return a < b;       // 都无数字：字典序
+    if(!ha && hb) return true;         // 无数字优先
+    if(ha && !hb) return false;        // 有数字靠后
+    if(na != nb) return na < nb;       // 数字不同：数字大小
+    return a < b;                      // 数字相同：字典序
+}
+```
+
+---
+
+## 1010emailsort.cpp - 邮箱排序
+
+### 题目描述
+
+输入若干邮箱地址，按以下规则排序：
+1. 按域名（@后面部分）升序排列
+2. 如果域名相同，按用户名（@前面部分）降序排列
+
+### 核心知识点
+
+1. **字符串分割**：使用 `find('@')` 定位分隔符
+   - `substr(0, pos)` 获取用户名
+   - `substr(pos+1)` 获取域名
+
+2. **多级排序**：
+   - 第一关键字：域名升序
+   - 第二关键字：用户名降序
+
+### 关键代码
+
+```cpp
+bool cmp(const string &a, const string &b){
+    int pa = a.find('@');
+    int pb = b.find('@');
+    string ua = a.substr(0, pa);  // 用户名
+    string ha = a.substr(pa+1);   // 域名
+    if(ha != hb) return ha < hb;  // 域名优先
+    return ua > ub;               // 用户名降序
+}
+```
+
+---
+
+## 1011mayasort.cpp - 玛雅日历排序
+
+### 题目描述
+
+输入若干玛雅日期（格式：`日. 月 年`），按时间先后顺序排序。
+
+### 核心知识点
+
+1. **日期转换**：将玛雅日期转换为总天数进行比较
+   - 玛雅历：每月20天，每年19个月，共365天
+
+2. **映射表**：使用 `map<string, int>` 将月份名称映射为数字
+
+3. **结构体排序**：定义 `struct date` 并实现自定义比较函数
+
+4. **总天数计算公式**：
+   ```
+   sum = year * 365 + month_index * 20 + day
+   ```
+
+### 关键代码
+
+```cpp
+struct date{
+    int day;
+    string mon;
+    int year;
+    int sum;  // 总天数
+};
+
+bool cmp(const date &a, const date &b){
+    return a.sum > b.sum;  // 降序排列
+}
+```
+
+---
+
+## 1012biginteger.cpp - 大整数加法
 
 ### 题目描述
 
@@ -267,12 +367,6 @@ value = Σ(d_i × 3^i)  其中 d_i ∈ {-1, 0, 1}
 
 4. **循环条件**：`i >= 0 || j >= 0 || carry`
 
-### 算法流程
-
-```
-字符串 a, b → 从低位到高位逐位相加 → 处理进位 → 反转结果
-```
-
 ### 关键代码
 
 ```cpp
@@ -286,14 +380,9 @@ while (i >= 0 || j >= 0 || carry) {
 reverse(result.begin(), result.end());
 ```
 
-### 复杂度分析
-
-- 时间复杂度：O(max(n, m))，n和m分别为两个数的位数
-- 空间复杂度：O(max(n, m) + 1)，存储结果
-
 ---
 
-## 1009binaryreverse.cpp - 二进制反转
+## 1013binaryreverse.cpp - 二进制反转
 
 ### 题目描述
 
@@ -313,39 +402,9 @@ reverse(result.begin(), result.end());
 
 4. **前导零处理**：去除不必要的前导零
 
-### 算法流程
-
-```
-十进制字符串 → 二进制字符串 → 反转 → 十进制字符串
-```
-
-### 关键代码
-
-```cpp
-string decToBin(string dec) {
-    string bin;
-    while (dec != "0") {
-        int rem;
-        dec = div2(dec, rem);
-        bin.push_back(rem ? '1' : '0');
-    }
-    reverse(bin.begin(), bin.end());
-    return bin;
-}
-
-string binToDec(const string& bin) {
-    string res = "0";
-    for (char bit : bin) {
-        // res = res * 2 + (bit - '0')
-        // ... 大数乘法和加法
-    }
-    return res;
-}
-```
-
 ---
 
-## 1010highprecisiondecimal.cpp - 高精度小数加法
+## 1014highprecisiondecimal.cpp - 高精度小数加法
 
 ### 题目描述
 
@@ -366,21 +425,205 @@ string binToDec(const string& bin) {
 
 4. **前导零处理**：整数部分去除前导零
 
+---
+
+## 1015highprefloatjianfa.cpp - 高精度小数减法
+
+### 题目描述
+
+输入两个高精度十进制小数和精度N，输出它们的差（四舍五入到N位小数）。
+
+### 核心知识点
+
+1. **大小比较**：先比较两个数的大小，确定结果符号
+   - 整数部分长度不同：长度大的数更大
+   - 整数部分相同：逐位比较
+   - 整数部分相同：比较小数部分
+
+2. **绝对值减法**：保证被减数 >= 减数
+   - 固定长度减法：`subtract_fixed(a, b)`
+
+3. **借位处理**：减法需要处理借位
+   - `borrow`：借位标志
+   - 当前位不够减时，借1当10
+
+4. **进位处理**：四舍五入时可能产生进位
+
+### 关键代码
+
+```cpp
+string subtract_fixed(const string& a, const string& b) {
+    int len = a.size();
+    string res(len, '0');
+    int borrow = 0;
+    for (int i = len - 1; i >= 0; --i) {
+        int ai = a[i] - '0';
+        int bi = b[i] - '0' + borrow;
+        if (ai >= bi) {
+            res[i] = (ai - bi) + '0';
+            borrow = 0;
+        } else {
+            res[i] = (ai + 10 - bi) + '0';
+            borrow = 1;
+        }
+    }
+    return res;
+}
+```
+
+---
+
+## 1016取模.cpp - 快速幂取模
+
+### 题目描述
+
+计算 (A^B) % C，其中A、B、C可能很大。
+
+### 核心知识点
+
+1. **快速幂算法**：将指数分解为二进制，减少乘法次数
+   - 时间复杂度：O(log B)
+   - 普通方法：O(B)
+
+2. **模运算性质**：
+   - `(a * b) % mod = ((a % mod) * (b % mod)) % mod`
+   - `(a + b) % mod = ((a % mod) + (b % mod)) % mod`
+
+3. **位运算应用**：
+   - `B & 1`：判断最低位是否为1
+   - `B >>= 1`：右移一位，处理下一位
+
 ### 算法流程
 
 ```
-解析小数 → 对齐位数 → 放大为整数 → 加法 → 四舍五入 → 格式化输出
+初始化 ans = 1
+while B > 0:
+    if B的最低位为1:
+        ans = (ans * A) % C
+    A = (A * A) % C
+    B = B >> 1
+返回 ans
 ```
 
 ### 关键代码
 
 ```cpp
-int K = max({ (int)fracA.size(), (int)fracB.size(), N + 1 });
-string bigA = intA + fracA_pad;  // 如 "123.45" → "12345"
-string bigB = intB + fracB_pad;
+int modPow(int A, int B, int C) {
+    int ans = 1 % C;
+    A %= C;
+    while (B > 0) {
+        if (B & 1) {
+            ans = ans * A % C;
+        }
+        B >>= 1;
+        A = A * A % C;
+    }
+    return ans;
+}
+```
 
-if (K > N && fracPart[N] >= '5') {
-    // 进位处理
+---
+
+## 1017negabinary.cpp - 负二进制转换
+
+### 题目描述
+
+将十进制数转换为负二进制表示（基数为-2）。
+
+### 核心知识点
+
+1. **负进制概念**：基数为负数的进制表示
+   - 负二进制：每一位的权值为 (-2)^i
+   - 数码范围：{0, 1}
+
+2. **转换算法**：
+   - 当数为奇数时，当前位为1，否则为0
+   - 更新：`n = (n - r) / -2`，其中 r 是当前位
+
+3. **大整数运算**：处理超大数的加减乘除
+   - 加1、减1、乘2、除2
+
+4. **符号处理**：负数和正数分开处理
+
+### 关键公式
+
+负二进制 `b_n b_{n-1} ... b_1 b_0` 的值：
+```
+value = Σ(b_i × (-2)^i)  其中 b_i ∈ {0, 1}
+```
+
+---
+
+## 1018fraction.cpp - 分数求和
+
+### 题目描述
+
+输入n个分数，计算它们的和并化简为最简分数形式输出。
+
+### 核心知识点
+
+1. **分数通分**：计算最小公倍数（LCM）
+   - `lcm(a, b) = a / gcd(a, b) * b`
+
+2. **分数加法**：
+   ```
+   a/b + c/d = (a*d + c*b) / (b*d)
+   ```
+
+3. **分数化简**：使用 GCD 约分
+   - `gcd(numerator, denominator)`
+
+4. **大数处理**：使用 `long long` 存储分子分母
+
+### 关键代码
+
+```cpp
+for (int i = 0; i < n; ++i) {
+    // 解析分数 a/b
+    long long lcm = sum_den / gcd(sum_den, b) * b;
+    sum_num = sum_num * (lcm / sum_den) + a * (lcm / b);
+    sum_den = lcm;
+    
+    // 约分
+    long long g = gcd(sum_num, sum_den);
+    sum_num /= g;
+    sum_den /= g;
+}
+```
+
+---
+
+## 1019counttokens.cpp - 字符统计
+
+### 题目描述
+
+输入T行文本，统计每行中大写字母、小写字母、空格、数字和其他字符的数量。
+
+### 核心知识点
+
+1. **字符分类**：使用条件判断分类字符
+   - 大写字母：`ch >= 'A' && ch <= 'Z'`
+   - 小写字母：`ch >= 'a' && ch <= 'z'`
+   - 空格：`ch == ' '`
+   - 数字：`ch >= '0' && ch <= '9'`
+   - 其他：以上都不是
+
+2. **字符串遍历**：使用范围for循环遍历每个字符
+
+3. **输入处理**：
+   - `cin >> T` 读取测试用例数
+   - `cin.ignore()` 忽略换行符
+   - `getline(cin, line)` 读取整行
+
+### 关键代码
+
+```cpp
+for (char ch : line) {
+    if (ch >= 'A' && ch <= 'Z') upper++;
+    else if (ch >= 'a' && ch <= 'z') lower++;
+    else if (ch == ' ') space++;
+    else if (ch >= '0' && ch <= '9') digit++;
+    else other++;
 }
 ```
 

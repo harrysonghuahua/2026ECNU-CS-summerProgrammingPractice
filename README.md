@@ -8,28 +8,41 @@
 
 ## 文件列表
 
-| 文件 | 题目 | 功能描述 |
-|------|------|---------|
-| [1001exchange.cpp](1001exchange.cpp) | 进制转换 | 将A进制数转换为B进制数 |
-| [1002Rtodec.cpp](1002Rtodec.cpp) | R进制转十进制 | 将R进制数转换为最简带分数形式 |
-| [1003minnum.cpp](1003minnum.cpp) | 最小数值 | 分配数码使字符串表示的数值最小 |
-| [1003jichu.cpp](1003jichu.cpp) | 最小数值(基础版) | 使用冒泡排序实现的基础版本 |
-| [1004.cpp](1004.cpp) | 十六进制输出 | 输出整数/浮点数的十六进制字节表示 |
-| [1005packingdensity.cpp](1005packingdensity.cpp) | 字符密度 | 统计字符串的二进制1的个数占比 |
-| [1006primenum.cpp](1006primenum.cpp) | 素数进制加法 | 使用素数作为基底实现混合进制加法 |
-| [1007balencetenary.cpp](1007balencetenary.cpp) | 平衡三进制 | 将平衡三进制转换为十进制带分数 |
-| [1008pointpair.cpp](1008pointpair.cpp) | 点对最小距离和 | 排序后相邻点配对，求和最小距离 |
-| [1009strcmppro.cpp](1009strcmppro.cpp) | 字符串比较排序 | 按数字大小优先排序，数字相同按字典序 |
-| [1010emailsort.cpp](1010emailsort.cpp) | 邮箱排序 | 按域名升序，域名相同按用户名降序 |
-| [1011mayasort.cpp](1011mayasort.cpp) | 玛雅日历排序 | 将玛雅日期转换为总天数进行排序 |
-| [1012biginteger.cpp](1012biginteger.cpp) | 大整数加法 | 使用字符串实现任意精度大整数加法 |
-| [1013binaryreverse.cpp](1013binaryreverse.cpp) | 二进制反转 | 十进制转二进制反转后转回十进制 |
-| [1014highprecisiondecimal.cpp](1014highprecisiondecimal.cpp) | 高精度小数加法 | 支持任意精度的十进制小数加法 |
-| [1015highprefloatjianfa.cpp](1015highprefloatjianfa.cpp) | 高精度小数减法 | 支持任意精度的十进制小数减法 |
-| [1016取模.cpp](1016取模.cpp) | 快速幂取模 | 使用快速幂算法计算 (A^B) % C |
-| [1017negabinary.cpp](1017negabinary.cpp) | 负二进制转换 | 将十进制数转换为负二进制表示 |
-| [1018fraction.cpp](1018fraction.cpp) | 分数求和 | 多个分数相加并化简为最简形式 |
-| [1019counttokens.cpp](1019counttokens.cpp) | 字符统计 | 统计大写、小写、空格、数字和其他字符数量 |
+| 文件                                                         | 题目             | 功能描述                                 |
+| ------------------------------------------------------------ | ---------------- | ---------------------------------------- |
+| [1001exchange.cpp](1001exchange.cpp)                         | 进制转换         | 将A进制数转换为B进制数                   |
+| [1002Rtodec.cpp](1002Rtodec.cpp)                             | R进制转十进制    | 将R进制数转换为最简带分数形式            |
+| [1003minnum.cpp](1003minnum.cpp)                             | 最小数值         | 分配数码使字符串表示的数值最小           |
+| [1003jichu.cpp](1003jichu.cpp)                               | 最小数值(基础版) | 使用冒泡排序实现的基础版本               |
+| [1004.cpp](1004.cpp)                                         | 十六进制输出     | 输出整数/浮点数的十六进制字节表示        |
+| [1005packingdensity.cpp](1005packingdensity.cpp)             | 字符密度         | 统计字符串的二进制1的个数占比            |
+| [1006primenum.cpp](1006primenum.cpp)                         | 素数进制加法     | 使用素数作为基底实现混合进制加法         |
+| [1007balencetenary.cpp](1007balencetenary.cpp)               | 平衡三进制       | 将平衡三进制转换为十进制带分数           |
+| [1008pointpair.cpp](1008pointpair.cpp)                       | 点对最小距离和   | 排序后相邻点配对，求和最小距离           |
+| [1009strcmppro.cpp](1009strcmppro.cpp)                       | 字符串比较排序   | 按数字大小优先排序，数字相同按字典序     |
+| [1010emailsort.cpp](1010emailsort.cpp)                       | 邮箱排序         | 按域名升序，域名相同按用户名降序         |
+| [1011mayasort.cpp](1011mayasort.cpp)                         | 玛雅日历排序     | 将玛雅日期转换为总天数进行排序           |
+| [1012biginteger.cpp](1012biginteger.cpp)                     | 大整数加法       | 使用字符串实现任意精度大整数加法         |
+| [1013binaryreverse.cpp](1013binaryreverse.cpp)               | 二进制反转       | 十进制转二进制反转后转回十进制           |
+| [1014highprecisiondecimal.cpp](1014highprecisiondecimal.cpp) | 高精度小数加法   | 支持任意精度的十进制小数加法             |
+| [1015highprefloatjianfa.cpp](1015highprefloatjianfa.cpp)     | 高精度小数减法   | 支持任意精度的十进制小数减法             |
+| [1016取模.cpp](1016取模.cpp)                                 | 快速幂取模       | 使用快速幂算法计算 (A^B) % C             |
+| [1017negabinary.cpp](1017negabinary.cpp)                     | 负二进制转换     | 将十进制数转换为负二进制表示             |
+| [1018fraction.cpp](1018fraction.cpp)                         | 分数求和         | 多个分数相加并化简为最简形式             |
+| [1019counttokens.cpp](1019counttokens.cpp)                   | 字符统计         | 统计大写、小写、空格、数字和其他字符数量 |
+| [1020brakets.cpp](1020brakets.cpp)                           | 括号匹配         | 使用栈判断括号是否正确匹配               |
+| [1021countword.cpp](1021countword.cpp)                       | 单词统计         | 统计非忽略词的单词数量                   |
+| [1022fuck101.cpp](1022fuck101.cpp)                           | 数字101          | 使用DP统计不含子串101的二进制串数量      |
+| [1023string01.cpp](1023string01.cpp)                         | 字符串生成       | 按规则生成0和取反字符串                  |
+| [1024stringextension.cpp](1024stringextension.cpp)           | 字符串扩展       | 根据下一个字符决定是否扩展当前字符       |
+| [1025nosamestring.cpp](1025nosamestring.cpp)                 | 无重复字符串     | （待实现）                               |
+| [1026lineardp.cpp](1026lineardp.cpp)                         | 线性DP           | 计算字符串转换的最小代价                 |
+| [1027.cpp](1027.cpp)                                         | 去重单词         | 提取并输出唯一单词                       |
+| [1028hash.cpp](1028hash.cpp)                                 | Hash             | （待实现）                               |
+| [1029score.cpp](1029score.cpp)                               | 括号分数         | 计算括号字符串的分数值                   |
+| [1030_0_1backage.cpp](1030_0_1backage.cpp)                   | 0-1背包          | 使用动态规划求解0-1背包问题              |
+| [1031.cpp](1031.cpp)                                         | 天平称重         | 使用DFS枚举砝码状态求解可称量重量        |
+| [1032ways_of_walksstares.cpp](1032ways_of_walksstares.cpp)   | 台阶走法         | 使用递推计算走台阶的方法数               |
 
 ---
 
@@ -244,6 +257,7 @@ for (long long i = 0; i < n-1; i += 2) {
 ### 题目描述
 
 输入若干字符串，按以下规则排序：
+
 1. 如果包含数字，按数字大小升序排列
 2. 如果都不含数字，按字典序升序排列
 3. 一个含数字一个不含，不含数字的排在前面
@@ -283,6 +297,7 @@ bool cmp(const string &a, const string &b){
 ### 题目描述
 
 输入若干邮箱地址，按以下规则排序：
+
 1. 按域名（@后面部分）升序排列
 2. 如果域名相同，按用户名（@前面部分）降序排列
 
@@ -548,6 +563,7 @@ int modPow(int A, int B, int C) {
 ### 关键公式
 
 负二进制 `b_n b_{n-1} ... b_1 b_0` 的值：
+
 ```
 value = Σ(b_i × (-2)^i)  其中 b_i ∈ {0, 1}
 ```
@@ -566,6 +582,7 @@ value = Σ(b_i × (-2)^i)  其中 b_i ∈ {0, 1}
    - `lcm(a, b) = a / gcd(a, b) * b`
 
 2. **分数加法**：
+
    ```
    a/b + c/d = (a*d + c*b) / (b*d)
    ```
@@ -583,7 +600,7 @@ for (int i = 0; i < n; ++i) {
     long long lcm = sum_den / gcd(sum_den, b) * b;
     sum_num = sum_num * (lcm / sum_den) + a * (lcm / b);
     sum_den = lcm;
-    
+
     // 约分
     long long g = gcd(sum_num, sum_den);
     sum_num /= g;
@@ -624,6 +641,408 @@ for (char ch : line) {
     else if (ch == ' ') space++;
     else if (ch >= '0' && ch <= '9') digit++;
     else other++;
+}
+```
+
+---
+
+## 1020brakets.cpp - 括号匹配
+
+### 题目描述
+
+输入n个字符串，判断每个字符串中的括号是否正确匹配（包括圆括号、方括号、花括号）。
+
+### 核心知识点
+
+1. **栈的应用**：使用栈存储左括号，遇到右括号时弹出匹配的左括号
+   - 左括号：压入栈
+   - 右括号：检查栈顶是否匹配，匹配则弹出
+
+2. **匹配规则**：
+   - `)` 匹配 `(`
+   - `]` 匹配 `[`
+   - `}` 匹配 `{`
+
+3. **边界情况**：
+   - 遇到右括号时栈为空：不匹配
+   - 遍历结束后栈不为空：不匹配
+
+### 关键代码
+
+```cpp
+bool isBalanced(const string& s) {
+    stack<char> st;
+    for (char ch : s) {
+        if (ch == '(' || ch == '[' || ch == '{') {
+            st.push(ch);
+        } else {
+            if (st.empty()) return false;
+            char top = st.top();
+            if ((ch == ')' && top != '(') ||
+                (ch == ']' && top != '[') ||
+                (ch == '}' && top != '{')) {
+                return false;
+            }
+            st.pop();
+        }
+    }
+    return st.empty();
+}
+```
+
+---
+
+## 1021countword.cpp - 单词统计
+
+### 题目描述
+
+输入T行文本，统计每行中不属于忽略词列表的单词数量。忽略词包括：the, a, an, of, for, and。
+
+### 核心知识点
+
+1. **字符串分割**：使用 `strtok()` 按空格分割字符串
+
+2. **大小写转换**：使用 `tolower()` 将单词转为小写进行比较
+
+3. **忽略词列表**：定义常量数组存储需要忽略的单词
+
+4. **输入处理**：使用 `fgets()` 读取整行，`getchar()` 消耗换行符
+
+### 关键代码
+
+```cpp
+char *word = strtok(line, " ");
+while (word != NULL) {
+    char lowerWord[105];
+    for (int i = 0; word[i]; i++) {
+        lowerWord[i] = tolower(word[i]);
+    }
+    if (!isIgnoredWord(lowerWord)) {
+        count++;
+    }
+    word = strtok(NULL, " ");
+}
+```
+
+---
+
+## 1022fuck101.cpp - 数字101
+
+### 题目描述
+
+统计长度为n的二进制串中，不含子串"101"的串的数量。
+
+### 核心知识点
+
+1. **动态规划**：定义三个状态
+   - `dp0[i]`：长度为i，以0结尾的合法串数量
+   - `dp1[i]`：长度为i，以1结尾的合法串数量
+   - `dp2[i]`：长度为i，以10结尾的合法串数量
+
+2. **状态转移**：
+   - `dp0[i] = dp0[i-1] + dp2[i-1]`（前面加0）
+   - `dp1[i] = dp0[i-1] + dp1[i-1]`（前面加1）
+   - `dp2[i] = dp1[i-1]`（前面加0，构成10）
+
+3. **答案**：`dp0[n] + dp1[n] + dp2[n]`
+
+### 关键代码
+
+```cpp
+dp0[0] = 1;
+dp1[0] = 0;
+dp2[0] = 0;
+for (int i = 1; i <= MAXN; i++) {
+    dp0[i] = dp0[i-1] + dp2[i-1];
+    dp1[i] = dp0[i-1] + dp1[i-1];
+    dp2[i] = dp1[i-1];
+}
+```
+
+---
+
+## 1023string01.cpp - 字符串生成
+
+### 题目描述
+
+按规则生成字符串：s0="0"，si = s(i-1) + reverse(invert(s(i-1)))，其中invert是取反（0变1，1变0）。
+
+### 核心知识点
+
+1. **字符串操作**：字符串拼接、字符遍历修改
+
+2. **递归定义**：每一步基于前一步的结果生成
+
+3. **取反操作**：遍历字符串，将每个字符取反
+
+### 关键代码
+
+```cpp
+string s = "0";
+for (int step = 0; step < i; step++) {
+    string anti = s;
+    for (char &c : anti) {
+        c = (c == '0' ? '1' : '0');
+    }
+    s += anti;
+}
+```
+
+---
+
+## 1024stringextension.cpp - 字符串扩展
+
+### 题目描述
+
+输入一个字符串，根据规则扩展：如果当前字符的下一个字符比它大，则当前字符重复一次；否则只保留一次。
+
+### 核心知识点
+
+1. **字符串遍历**：逐个字符处理
+
+2. **条件判断**：比较当前字符与下一个字符的大小
+
+3. **边界处理**：最后一个字符直接保留
+
+### 关键代码
+
+```cpp
+for (int i = 0; i < n; i++) {
+    if (i == n-1) {
+        res += s[i];
+        continue;
+    }
+    int j = i + 1;
+    while (j < n && s[j] == s[i]) j++;
+    if (j == n) {
+        res += s[i];
+    } else if (s[j] > s[i]) {
+        res += s[i];
+        res += s[i];
+    } else {
+        res += s[i];
+    }
+}
+```
+
+---
+
+## 1025nosamestring.cpp - 无重复字符串
+
+### 题目描述
+
+（待实现）
+
+### 核心知识点
+
+（待补充）
+
+---
+
+## 1026lineardp.cpp - 线性DP
+
+### 题目描述
+
+输入字符串s（包含0、1、?），将?替换为0或1，使得相邻字符变化的代价最小。0→1的代价为W1，1→0的代价为W2。
+
+### 核心知识点
+
+1. **动态规划状态定义**：`dp[i][c]` 表示处理完前i个字符，第i-1个字符为c的最小代价
+
+2. **状态转移**：
+   - 从 `dp[i][0]` 转移到 `dp[i+1][0]` 或 `dp[i+1][1]`
+   - 从 `dp[i][1]` 转移到 `dp[i+1][0]` 或 `dp[i+1][1]`
+
+3. **初始状态**：第一个字符可以是0或1（取决于输入）
+
+### 关键代码
+
+```cpp
+vector<vector<int>> dp(n+1, vector<int>(2, INF));
+if (s[0] == '0' || s[0] == '?') dp[1][0] = 0;
+if (s[0] == '1' || s[0] == '?') dp[1][1] = 0;
+
+for (int i = 1; i < n; ++i) {
+    for (int prev = 0; prev <= 1; ++prev) {
+        if (dp[i][prev] == INF) continue;
+        for (int cur = 0; cur <= 1; ++cur) {
+            if (s[i] != '?' && s[i] != (cur + '0')) continue;
+            int add = 0;
+            if (prev == 0 && cur == 1) add = W1;
+            else if (prev == 1 && cur == 0) add = W2;
+            dp[i+1][cur] = min(dp[i+1][cur], dp[i][prev] + add);
+        }
+    }
+}
+```
+
+---
+
+## 1027.cpp - 去重单词
+
+### 题目描述
+
+输入T行文本，提取每行中的唯一单词，按字典序输出。
+
+### 核心知识点
+
+1. **集合去重**：使用 `set<string>` 自动去重并排序
+
+2. **单词提取**：遍历字符，只保留字母部分作为单词
+
+3. **输入处理**：使用 `getline()` 读取整行
+
+### 关键代码
+
+```cpp
+set<string> words;
+string word;
+for (char ch : line) {
+    if (isalpha(ch)) {
+        word.push_back(ch);
+    } else {
+        if (!word.empty()) {
+            words.insert(word);
+            word.clear();
+        }
+    }
+}
+```
+
+---
+
+## 1028hash.cpp - Hash
+
+### 题目描述
+
+（待实现）
+
+### 核心知识点
+
+（待补充）
+
+---
+
+## 1029score.cpp - 括号分数
+
+### 题目描述
+
+输入一个合法的括号字符串，计算其分数。规则：`()`得1分，`(A)`得2\*A分，`AB`得A+B分。
+
+### 核心知识点
+
+1. **栈的应用**：使用栈存储当前层的分数
+
+2. **分数计算规则**：
+   - 遇到`(`：压入0，表示新层开始
+   - 遇到`)`：弹出当前层，若为0则得1，否则得2倍
+
+3. **状态管理**：栈顶始终存储当前累计分数
+
+### 关键代码
+
+```cpp
+stack<int> st;
+st.push(0);
+for (char c : s) {
+    if (c == '(') {
+        st.push(0);
+    } else {
+        int inner = st.top(); st.pop();
+        int outer = st.top(); st.pop();
+        int add = (inner == 0) ? 1 : 2 * inner;
+        st.push(outer + add);
+    }
+}
+return st.top();
+```
+
+---
+
+## 1030_0_1backage.cpp - 0-1背包
+
+### 题目描述
+
+有n个物品，每个物品有重量w[i]和价值p[i]，背包容量为M，求最大价值。
+
+### 核心知识点
+
+1. **动态规划**：`dp[j]` 表示容量为j时的最大价值
+
+2. **状态转移**：`dp[j] = max(dp[j], dp[j-w[i]] + p[i])`
+
+3. **逆序更新**：0-1背包需逆序遍历容量，防止重复选择
+
+### 关键代码
+
+```cpp
+vector<int> dp(M+1, 0);
+for (int i = 0; i < n; ++i) {
+    for (int j = M; j >= w[i]; --j) {
+        dp[j] = max(dp[j], dp[j-w[i]] + p[i]);
+    }
+}
+```
+
+---
+
+## 1031.cpp - 天平称重
+
+### 题目描述
+
+给定n个砝码，每个砝码可以放在物体对侧、物体同侧或不放，求可以称出的所有重量。
+
+### 核心知识点
+
+1. **深度优先搜索（DFS）**：枚举每个砝码的三种状态
+
+2. **状态表示**：`curSum` 表示当前天平两边的差值
+
+3. **标记可称重量**：使用布尔数组标记可以称出的重量
+
+### 关键代码
+
+```cpp
+void dfs(int idx, int curSum) {
+    if (idx == n) {
+        if (curSum > 0) canMeasure[curSum] = true;
+        return;
+    }
+    dfs(idx+1, curSum);           // 不放
+    dfs(idx+1, curSum + weights[idx]);  // 物体对侧
+    dfs(idx+1, curSum - weights[idx]);  // 物体同侧
+}
+```
+
+---
+
+## 1032ways_of_walksstares.cpp - 台阶走法
+
+### 题目描述
+
+每次可以走1、2、3、4级台阶，求走到第n级台阶的走法总数。
+
+### 核心知识点
+
+1. **递推公式**：`f[i] = f[i-1] + f[i-2] + f[i-3] + f[i-4]`
+
+2. **初始条件**：
+   - `f[0] = 1`（起点）
+   - `f[1] = 1`（1种走法）
+   - `f[2] = 2`（1+1, 2）
+   - `f[3] = 4`（1+1+1, 1+2, 2+1, 3）
+
+3. **预处理**：提前计算所有可能的结果，查询时O(1)
+
+### 关键代码
+
+```cpp
+f[0] = 1;
+f[1] = 1;
+f[2] = 2;
+f[3] = 4;
+for (int i = 4; i <= MAXN; ++i) {
+    f[i] = f[i-1] + f[i-2] + f[i-3] + f[i-4];
 }
 ```
 
